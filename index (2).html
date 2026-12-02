@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faça dinheiro usando apenas o celular</title>
+<meta name="description" content="Guia em PDF, passo a passo, para começar a ter renda extra usando apenas o celular.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--navy:#0B1B3A;--navy2:#13294F;--green:#16B873;--greend:#0E9A5F;--ink:#16203A;--mute:#55607A;--bg:#F5F7FB;--line:#E2E7F0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6;font-size:17px;overflow-x:hidden}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+svg.i{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+/* topo */
+.nav{background:var(--navy);padding:16px 0}
+.nav .w{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:1rem}
+.logo span{background:var(--green);width:34px;height:34px;border-radius:10px;display:grid;place-items:center}
+.logo svg{width:20px;height:20px}
+.nav a.b{font-size:.9rem;padding:10px 18px}
+.btn{display:inline-block;background:var(--green);color:#fff;font-weight:800;font-size:1.1rem;padding:17px 32px;border-radius:12px;text-decoration:none;box-shadow:0 8px 22px rgba(22,184,115,.35);transition:.15s}
+.btn:hover{background:var(--greend);transform:translateY(-1px)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+/* hero */
+.hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:56px 0 72px;overflow:hidden}
+.hero .w{display:grid;gap:40px;align-items:center}
+@media(min-width:860px){.hero .w{grid-template-columns:1.15fr .85fr}}
+.tag{display:inline-block;background:rgba(22,184,115,.16);color:#7CF0BC;padding:6px 14px;border-radius:999px;font-size:.88rem;font-weight:600;margin-bottom:18px}
+h1{font-size:clamp(2.1rem,6.5vw,3.5rem);line-height:1.08;letter-spacing:-.02em;margin-bottom:20px}
+.hero p.l{font-size:1.15rem;color:#C9D4EA;max-width:52ch;margin-bottom:28px}
+.hero small{display:block;margin-top:14px;color:#9FB0D0;font-size:.9rem}
+.art{justify-self:center;width:min(340px,100%)}
+.art svg{width:100%;height:auto;display:block}
+/* faixa */
+.strip{background:#fff;border-bottom:1px solid var(--line)}
+.strip .w{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding-top:22px;padding-bottom:22px}
+@media(min-width:800px){.strip .w{grid-template-columns:repeat(4,1fr)}}
+.strip div{display:flex;align-items:center;gap:10px;font-weight:600;font-size:.93rem}
+.strip svg{color:var(--green)}
+/* secoes */
+section{padding:64px 0}
+.alt{background:var(--bg)}
+.kick{color:var(--greend);font-weight:700;font-size:.9rem;margin-bottom:8px}
+h2{font-size:clamp(1.6rem,4.5vw,2.3rem);line-height:1.15;letter-spacing:-.01em;margin-bottom:12px}
+.sub{color:var(--mute);max-width:58ch;margin-bottom:34px}
+.grid{display:grid;gap:18px}
+@media(min-width:760px){.grid.g2{grid-template-columns:1fr 1fr}.grid.g3{grid-template-columns:repeat(3,1fr)}}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 2px 10px rgba(11,27,58,.04)}
+.ic{width:50px;height:50px;border-radius:14px;background:#E3F8EE;color:var(--greend);display:grid;place-items:center;margin-bottom:14px}
+.card h3{font-size:1.1rem;margin-bottom:6px}
+.card p{color:var(--mute);font-size:.97rem}
+/* passos */
+.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;position:relative}
+.step b{position:absolute;top:-16px;left:22px;background:var(--navy);color:#fff;width:34px;height:34px;border-radius:50%;display:grid;place-items:center}
+.step svg.big{width:100%;height:96px;margin:6px 0 10px}
+.step h3{font-size:1.08rem;margin-bottom:4px}
+.step p{color:var(--mute);font-size:.96rem}
+/* para quem */
+.who{display:grid;gap:12px}
+.who li{list-style:none;display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.who svg{color:var(--green);margin-top:2px}
+/* faq */
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}
+summary:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+details p{margin-top:10px;color:var(--mute)}
+/* final */
+.final{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;text-align:center}
+.final p{color:#C9D4EA;max-width:50ch;margin:0 auto 26px}
+.guar{display:inline-flex;align-items:center;gap:8px;margin-top:18px;color:#9FB0D0;font-size:.92rem}
+footer{background:#071329;color:#8A9AB8;text-align:center;font-size:.82rem;padding:28px 0 40px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></symbol>
+  <symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><path d="M16 5.2a3.2 3.2 0 010 5.6M18 14.8c1.9.7 3 2.4 3 5.2"/></symbol>
+  <symbol id="wallet" viewBox="0 0 24 24"><path d="M3 7.5A2.5 2.5 0 015.5 5H18v3"/><rect x="3" y="8" width="18" height="12" rx="2.5"/><circle cx="16.5" cy="14" r="1.2"/></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.2 7.9-8 9-4.8-1.1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+  <symbol id="file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 9.5"/></symbol>
+  <symbol id="bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="route" viewBox="0 0 24 24"><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="6" r="2.2"/><path d="M8 18h6a3 3 0 000-6h-4a3 3 0 010-6h5.8"/></symbol>
+</svg>
+
+<div class="nav"><div class="w">
+  <div class="logo"><span><svg class="i" style="color:#fff"><use href="#phone"/></svg></span>Faça dinheiro usando apenas o celular</div>
+  <a class="btn b" href="https://pay.kiwify.com.br/isdjQFu">Quero o guia</a>
+</div></div>
+
+<header class="hero"><div class="w">
+  <div>
+    <span class="tag">Guia em PDF, passo a passo</span>
+    <h1>Faça dinheiro usando apenas o celular</h1>
+    <p class="l">Aprenda o caminho completo para começar a ter renda extra com o aparelho que você já tem no bolso. Sem computador, sem equipamento e sem investir em estoque.</p>
+    <a class="btn" href="https://pay.kiwify.com.br/isdjQFu">Quero o guia completo</a>
+    <small>Pagamento seguro pela Kiwify. Acesso ao PDF liberado após a confirmação.</small>
+  </div>
+  <div class="art" role="img" aria-label="Ilustração de um celular recebendo uma notificação de pagamento">
+    <svg viewBox="0 0 340 440">
+      <defs>
+        <linearGradient id="sc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B3A6B"/><stop offset="1" stop-color="#0F2347"/></linearGradient>
+        <linearGradient id="gr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2BD68C"/><stop offset="1" stop-color="#0E9A5F"/></linearGradient>
+      </defs>
+      <circle cx="285" cy="70" r="46" fill="#16B873" opacity=".18"/>
+      <circle cx="40" cy="360" r="34" fill="#16B873" opacity=".14"/>
+      <rect x="70" y="20" width="200" height="400" rx="34" fill="#050E21"/>
+      <rect x="78" y="28" width="184" height="384" rx="28" fill="url(#sc)"/>
+      <rect x="140" y="38" width="60" height="14" rx="7" fill="#050E21"/>
+      <text x="96" y="92" fill="#9FB0D0" font-size="13" font-family="system-ui,Arial">Seu saldo</text>
+      <text x="96" y="124" fill="#fff" font-size="28" font-weight="700" font-family="system-ui,Arial">R$ 0.000,00</text>
+      <rect x="96" y="140" width="148" height="6" rx="3" fill="#2A4A80"/><rect x="96" y="140" width="92" height="6" rx="3" fill="url(#gr)"/>
+      <rect x="92" y="172" width="156" height="62" rx="14" fill="#fff"/>
+      <circle cx="118" cy="203" r="15" fill="url(#gr)"/>
+      <path d="M111 203l5 5 9-10" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="142" y="198" fill="#16203A" font-size="13" font-weight="700" font-family="system-ui,Arial">Pix recebido</text>
+      <text x="142" y="217" fill="#55607A" font-size="12" font-family="system-ui,Arial">Novo cliente</text>
+      <rect x="92" y="246" width="156" height="44" rx="12" fill="#244574"/>
+      <circle cx="112" cy="268" r="9" fill="#3E6AAE"/><rect x="130" y="260" width="70" height="7" rx="3.5" fill="#5C86C5"/><rect x="130" y="272" width="46" height="6" rx="3" fill="#3E6AAE"/>
+      <rect x="92" y="302" width="156" height="44" rx="12" fill="#244574"/>
+      <circle cx="112" cy="324" r="9" fill="#3E6AAE"/><rect x="130" y="316" width="84" height="7" rx="3.5" fill="#5C86C5"/><rect x="130" y="328" width="52" height="6" rx="3" fill="#3E6AAE"/>
+      <rect x="92" y="362" width="156" height="36" rx="18" fill="url(#gr)"/>
+      <text x="170" y="385" text-anchor="middle" fill="#fff" font-size="13" font-weight="700" font-family="system-ui,Arial">Ver guia</text>
+      <circle cx="262" cy="150" r="26" fill="#FFC53D"/><circle cx="262" cy="150" r="19" fill="none" stroke="#E19F0B" stroke-width="3"/>
+      <text x="262" y="157" text-anchor="middle" fill="#B27800" font-size="20" font-weight="800" font-family="system-ui,Arial">R$</text>
+    </svg>
+    <p style="font-size:.78rem;color:#9FB0D0;text-align:center;margin-top:8px">Imagem ilustrativa. Não representa ganhos garantidos.</p>
+  </div>
+</div></header>
+
+<div class="strip"><div class="w">
+  <div><svg class="i"><use href="#file"/></svg>Guia completo em PDF</div>
+  <div><svg class="i"><use href="#bolt"/></svg>Acesso após o pagamento</div>
+  <div><svg class="i"><use href="#phone"/></svg>Tudo pelo celular</div>
+  <div><svg class="i"><use href="#shield"/></svg>Garantia de 7 dias</div>
+</div></div>
+
+<section><div class="w">
+  <p class="kick">O que você vai encontrar</p>
+  <h2>Tudo o que precisa para dar o primeiro passo</h2>
+  <p class="sub">Um conteúdo direto, organizado em ordem, para você sair do zero sem se perder em informação solta.</p>
+  <div class="grid g2">
+    <div class="card"><div class="ic"><svg class="i"><use href="#route"/></svg></div><h3>Passo a passo completo</h3><p>Do preparo até a primeira venda ou o primeiro serviço, em ordem e sem enrolação.</p></div>
+    <div class="card"><div class="ic"><svg class="i"><use href="#phone"/></svg></div><h3>Tudo pelo celular</h3><p>Aplicativos e ferramentas usados direto do aparelho, inclusive opções gratuitas.</p></div>
+    <div class="card"><div class="ic"><svg class="i"><use href="#users"/></svg></div><h3>Como conseguir clientes</h3><p>Onde procurar, o que dizer na primeira mensagem e como fechar o negócio.</p></div>
+    <div class="card"><div class="ic"><svg class="i"><use href="#wallet"/></svg></div><h3>Como receber o pagamento</h3><p>Pix, links de pagamento e organização básica do seu dinheiro.</p></div>
+  </div>
+</div></section>
+
+<section class="alt"><div class="w">
+  <p class="kick">Como funciona</p>
+  <h2>Em 3 passos simples</h2>
+  <p class="sub">Da compra até começar a aplicar, tudo acontece pelo celular.</p>
+  <div class="grid g3" style="margin-top:20px">
+    <div class="step"><b>1</b>
+      <svg class="big" viewBox="0 0 200 96"><rect x="60" y="14" width="80" height="68" rx="12" fill="#E3F8EE"/><rect x="74" y="30" width="52" height="8" rx="4" fill="#16B873"/><rect x="74" y="46" width="34" height="6" rx="3" fill="#B7E9D2"/><rect x="74" y="58" width="52" height="12" rx="6" fill="#0B1B3A"/></svg>
+      <h3>Faça o pagamento</h3><p>Clique no botão e finalize na página segura da Kiwify.</p></div>
+    <div class="step"><b>2</b>
+      <svg class="big" viewBox="0 0 200 96"><rect x="52" y="22" width="96" height="58" rx="10" fill="#E8EDF8"/><path d="M56 28l44 30 44-30" fill="none" stroke="#13294F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="142" cy="26" r="13" fill="#16B873"/><path d="M136 26l4 4 7-8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <h3>Receba o PDF</h3><p>Após a confirmação, o acesso chega no seu e-mail.</p></div>
+    <div class="step"><b>3</b>
+      <svg class="big" viewBox="0 0 200 96"><rect x="72" y="8" width="56" height="82" rx="10" fill="#0B1B3A"/><rect x="77" y="16" width="46" height="62" rx="6" fill="#fff"/><rect x="83" y="24" width="34" height="5" rx="2.5" fill="#16B873"/><rect x="83" y="35" width="34" height="4" rx="2" fill="#C9D3E6"/><rect x="83" y="44" width="28" height="4" rx="2" fill="#C9D3E6"/><rect x="83" y="53" width="34" height="4" rx="2" fill="#C9D3E6"/><rect x="83" y="62" width="22" height="4" rx="2" fill="#C9D3E6"/></svg>
+      <h3>Aplique no seu ritmo</h3><p>Abra o guia no celular e siga os passos na ordem.</p></div>
+  </div>
+</div></section>
+
+<section><div class="w">
+  <p class="kick">Para quem é</p>
+  <h2>Este guia foi feito para você que…</h2>
+  <ul class="who" style="margin-top:24px">
+    <li><svg class="i"><use href="#check"/></svg>Quer uma renda extra e só tem o celular para começar.</li>
+    <li><svg class="i"><use href="#check"/></svg>Nunca vendeu ou prestou serviço online e precisa de um caminho claro.</li>
+    <li><svg class="i"><use href="#check"/></svg>Tem pouco tempo livre e prefere seguir uma rotina simples.</li>
+    <li><svg class="i"><use href="#check"/></svg>Não quer investir em estoque nem em equipamentos caros.</li>
+  </ul>
+</div></section>
+
+<section class="alt"><div class="w">
+  <p class="kick">Dúvidas</p>
+  <h2>Perguntas frequentes</h2>
+  <div style="margin-top:24px;max-width:760px">
+    <details><summary>Preciso de computador?</summary><p>Não. O guia foi pensado para você executar tudo pelo celular.</p></details>
+    <details><summary>Quando recebo o PDF?</summary><p>Logo após a confirmação do pagamento. No Pix, costuma ser na hora.</p></details>
+    <details><summary>Tem garantia?</summary><p>Sim. Compras pela Kiwify têm garantia de 7 dias, conforme o Código de Defesa do Consumidor.</p></details>
+    <details><summary>Quanto vou ganhar?</summary><p>Depende do seu empenho, do tempo que você dedica e do seu mercado. O guia ensina o método, mas não promete valores nem resultados garantidos.</p></details>
+  </div>
+</div></section>
+
+<section class="final"><div class="w">
+  <h2>Comece hoje com o celular que você já tem</h2>
+  <p>Receba o guia completo e siga o passo a passo no seu ritmo.</p>
+  <a class="btn" href="https://pay.kiwify.com.br/isdjQFu">Quero o guia completo</a><br>
+  <span class="guar"><svg class="i" style="width:20px;height:20px"><use href="#shield"/></svg>Compra segura e garantia de 7 dias</span>
+</div></section>
+
+<footer><div class="w">© Faça dinheiro usando apenas o celular. Os resultados variam de pessoa para pessoa e não há garantia de ganhos. Pagamento processado pela Kiwify.</div></footer>
+
+</body>
+</html>
